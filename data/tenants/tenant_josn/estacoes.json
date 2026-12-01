@@ -1,0 +1,31 @@
+[
+  {
+    "_id": "EST_01",
+    "nome": "Recebimento",
+    "ordem_sequencial": 1,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": "EST_02"
+  },
+  {
+    "_id": "EST_02",
+    "nome": "Montagem",
+    "ordem_sequencial": 2,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": "EST_03",
+    "registra_insumos": true
+  },
+  {
+    "_id": "EST_03",
+    "nome": "Inspeção Final",
+    "ordem_sequencial": 3,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": "EST_04"
+  },
+  {
+    "_id": "EST_04",
+    "nome": "Expedição",
+    "ordem_sequencial": 4,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": null
+  }
+]

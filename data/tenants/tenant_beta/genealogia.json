@@ -1,0 +1,92 @@
+[
+  {
+    "_id": "gen_f90d3db7",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-09",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-3775",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:13.385Z"
+  },
+  {
+    "_id": "gen_ef8c7f7a",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-06",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-6217",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:14.602Z"
+  },
+  {
+    "_id": "gen_e37f37ff",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-12",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-6819",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:15.211Z"
+  },
+  {
+    "_id": "gen_ab3b9641",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-18",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-1354",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:16.730Z"
+  },
+  {
+    "_id": "gen_819d369f",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-10",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-5155",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:17.641Z"
+  },
+  {
+    "_id": "gen_1ed6b586",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-01",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-2932",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:19.160Z"
+  },
+  {
+    "_id": "gen_f61025f7",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-19",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-9348",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:19.464Z"
+  },
+  {
+    "_id": "gen_dee2b607",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-07",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-9950",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:19.769Z"
+  },
+  {
+    "_id": "gen_9b72092e",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-13",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-1231",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:20.682Z"
+  },
+  {
+    "_id": "gen_86324068",
+    "tenant_id": "tenant_beta",
+    "numero_serie_pai": "SN-SIM-MVA4UMXO-17",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-1123",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:51:22.506Z"
+  }
+]

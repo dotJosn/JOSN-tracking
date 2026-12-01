@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "tenant_alfa",
+    "razao_social": "Indústria Metalúrgica Alfa S/A",
+    "slug": "alfa",
+    "plano": "ENTERPRISE",
+    "status": "ATIVO",
+    "criado_em": "2026-10-15T18:00:00Z"
+  },
+  {
+    "_id": "tenant_beta",
+    "razao_social": "Beta Eletrônicos Ltda",
+    "slug": "beta",
+    "plano": "PRO",
+    "status": "ATIVO",
+    "criado_em": "2026-10-15T18:05:00Z"
+  },
+  {
+    "_id": "tenant_josn",
+    "razao_social": "JOSN",
+    "slug": "josn",
+    "plano": "ENTERPRISE",
+    "status": "ATIVO",
+    "criado_em": "2026-12-01T00:00:00Z"
+  }
+]

@@ -1,0 +1,1693 @@
+[
+  {
+    "_id": "evt_1001",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-99812",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 45,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-15T18:46:12Z"
+  },
+  {
+    "_id": "evt_1002",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-99812",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 1728,
+    "parametros": {},
+    "timestamp": "2026-10-15T19:15:00Z"
+  },
+  {
+    "_id": "evt_seed_1_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10001",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 129,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T00:42:59.000Z"
+  },
+  {
+    "_id": "evt_seed_1_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10001",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 63,
+    "parametros": {},
+    "timestamp": "2026-10-13T00:58:01.000Z"
+  },
+  {
+    "_id": "evt_seed_1_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10001",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 57,
+    "parametros": {
+      "tensao_v": "12.17",
+      "corrente_ma": "503"
+    },
+    "timestamp": "2026-10-13T01:06:15.000Z"
+  },
+  {
+    "_id": "evt_seed_1_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10001",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 30,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T01:11:37.000Z"
+  },
+  {
+    "_id": "evt_seed_2_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10002",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T01:05:03.000Z"
+  },
+  {
+    "_id": "evt_seed_2_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10002",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 73,
+    "parametros": {},
+    "timestamp": "2026-10-13T01:19:53.000Z"
+  },
+  {
+    "_id": "evt_seed_2_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10002",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 125,
+    "parametros": {
+      "tensao_v": "12.20",
+      "corrente_ma": "487"
+    },
+    "timestamp": "2026-10-13T01:29:54.000Z"
+  },
+  {
+    "_id": "evt_seed_2_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10002",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 175,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T01:49:37.000Z"
+  },
+  {
+    "_id": "evt_seed_3_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10003",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 161,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T01:39:16.000Z"
+  },
+  {
+    "_id": "evt_seed_3_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10003",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 99,
+    "parametros": {},
+    "timestamp": "2026-10-13T01:51:27.000Z"
+  },
+  {
+    "_id": "evt_seed_3_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10003",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 42,
+    "parametros": {
+      "tensao_v": "11.87",
+      "corrente_ma": "486"
+    },
+    "timestamp": "2026-10-13T02:11:14.000Z"
+  },
+  {
+    "_id": "evt_seed_3_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10003",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 103,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T02:25:08.000Z"
+  },
+  {
+    "_id": "evt_seed_4_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10004",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 123,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T02:09:34.000Z"
+  },
+  {
+    "_id": "evt_seed_4_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10004",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 120,
+    "parametros": {},
+    "timestamp": "2026-10-13T02:23:03.000Z"
+  },
+  {
+    "_id": "evt_seed_4_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10004",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 101,
+    "parametros": {
+      "tensao_v": "11.90",
+      "corrente_ma": "513"
+    },
+    "timestamp": "2026-10-13T02:34:30.000Z"
+  },
+  {
+    "_id": "evt_seed_4_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10004",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 168,
+    "parametros": {
+      "motivo": "Solda fria"
+    },
+    "timestamp": "2026-10-13T02:48:53.000Z"
+  },
+  {
+    "_id": "evt_seed_5_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10005",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 63,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T02:21:36.000Z"
+  },
+  {
+    "_id": "evt_seed_5_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10005",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 159,
+    "parametros": {},
+    "timestamp": "2026-10-13T02:28:56.000Z"
+  },
+  {
+    "_id": "evt_seed_5_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10005",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 78,
+    "parametros": {
+      "tensao_v": "11.95",
+      "corrente_ma": "482"
+    },
+    "timestamp": "2026-10-13T02:34:19.000Z"
+  },
+  {
+    "_id": "evt_seed_5_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10005",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 90,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T02:43:44.000Z"
+  },
+  {
+    "_id": "evt_seed_6_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10006",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 67,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T02:44:47.000Z"
+  },
+  {
+    "_id": "evt_seed_6_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10006",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 38,
+    "parametros": {},
+    "timestamp": "2026-10-13T02:48:23.000Z"
+  },
+  {
+    "_id": "evt_seed_6_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10006",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 166,
+    "parametros": {
+      "tensao_v": "11.82",
+      "corrente_ma": "504"
+    },
+    "timestamp": "2026-10-13T02:53:49.000Z"
+  },
+  {
+    "_id": "evt_seed_6_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10006",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 117,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T03:15:38.000Z"
+  },
+  {
+    "_id": "evt_seed_7_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10007",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 106,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T03:14:14.000Z"
+  },
+  {
+    "_id": "evt_seed_7_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10007",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 142,
+    "parametros": {},
+    "timestamp": "2026-10-13T03:20:08.000Z"
+  },
+  {
+    "_id": "evt_seed_7_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10007",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 40,
+    "parametros": {
+      "tensao_v": "11.87",
+      "corrente_ma": "488"
+    },
+    "timestamp": "2026-10-13T03:30:19.000Z"
+  },
+  {
+    "_id": "evt_seed_7_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10007",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 69,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T03:45:22.000Z"
+  },
+  {
+    "_id": "evt_seed_8_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10008",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 171,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T03:49:26.000Z"
+  },
+  {
+    "_id": "evt_seed_8_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10008",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 55,
+    "parametros": {},
+    "timestamp": "2026-10-13T03:56:51.000Z"
+  },
+  {
+    "_id": "evt_seed_8_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10008",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 144,
+    "parametros": {
+      "tensao_v": "11.86",
+      "corrente_ma": "484"
+    },
+    "timestamp": "2026-10-13T04:03:55.000Z"
+  },
+  {
+    "_id": "evt_seed_8_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10008",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 81,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T04:08:21.000Z"
+  },
+  {
+    "_id": "evt_seed_9_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10009",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 93,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T03:55:26.000Z"
+  },
+  {
+    "_id": "evt_seed_9_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10009",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 39,
+    "parametros": {},
+    "timestamp": "2026-10-13T04:04:17.000Z"
+  },
+  {
+    "_id": "evt_seed_9_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10009",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 89,
+    "parametros": {
+      "tensao_v": "12.10",
+      "corrente_ma": "512"
+    },
+    "timestamp": "2026-10-13T04:15:09.000Z"
+  },
+  {
+    "_id": "evt_seed_9_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10009",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 152,
+    "parametros": {
+      "motivo": "Avaria visual"
+    },
+    "timestamp": "2026-10-13T04:30:49.000Z"
+  },
+  {
+    "_id": "evt_seed_10_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10010",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 134,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T04:29:53.000Z"
+  },
+  {
+    "_id": "evt_seed_10_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10010",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 178,
+    "parametros": {},
+    "timestamp": "2026-10-13T04:43:29.000Z"
+  },
+  {
+    "_id": "evt_seed_10_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10010",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 163,
+    "parametros": {
+      "tensao_v": "12.02",
+      "corrente_ma": "486"
+    },
+    "timestamp": "2026-10-13T04:47:28.000Z"
+  },
+  {
+    "_id": "evt_seed_10_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10010",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 77,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T05:07:29.000Z"
+  },
+  {
+    "_id": "evt_seed_11_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10011",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 69,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T04:52:59.000Z"
+  },
+  {
+    "_id": "evt_seed_11_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10011",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 50,
+    "parametros": {},
+    "timestamp": "2026-10-13T05:01:27.000Z"
+  },
+  {
+    "_id": "evt_seed_11_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10011",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 105,
+    "parametros": {
+      "tensao_v": "12.02",
+      "corrente_ma": "505"
+    },
+    "timestamp": "2026-10-13T05:06:42.000Z"
+  },
+  {
+    "_id": "evt_seed_11_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10011",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 106,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T05:27:34.000Z"
+  },
+  {
+    "_id": "evt_seed_12_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10012",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 106,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T05:28:08.000Z"
+  },
+  {
+    "_id": "evt_seed_12_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10012",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 172,
+    "parametros": {},
+    "timestamp": "2026-10-13T05:32:36.000Z"
+  },
+  {
+    "_id": "evt_seed_12_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10012",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 115,
+    "parametros": {
+      "tensao_v": "11.87",
+      "corrente_ma": "486"
+    },
+    "timestamp": "2026-10-13T05:42:48.000Z"
+  },
+  {
+    "_id": "evt_seed_12_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10012",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 119,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T05:55:20.000Z"
+  },
+  {
+    "_id": "evt_seed_13_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10013",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T05:43:34.000Z"
+  },
+  {
+    "_id": "evt_seed_13_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10013",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 103,
+    "parametros": {},
+    "timestamp": "2026-10-13T05:49:55.000Z"
+  },
+  {
+    "_id": "evt_seed_13_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10013",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 69,
+    "parametros": {
+      "tensao_v": "12.11",
+      "corrente_ma": "481"
+    },
+    "timestamp": "2026-10-13T06:10:19.000Z"
+  },
+  {
+    "_id": "evt_seed_13_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10013",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 124,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T06:25:45.000Z"
+  },
+  {
+    "_id": "evt_seed_14_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10014",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 103,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T06:01:19.000Z"
+  },
+  {
+    "_id": "evt_seed_14_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10014",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 143,
+    "parametros": {},
+    "timestamp": "2026-10-13T06:21:31.000Z"
+  },
+  {
+    "_id": "evt_seed_14_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10014",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 168,
+    "parametros": {
+      "tensao_v": "12.00",
+      "corrente_ma": "497"
+    },
+    "timestamp": "2026-10-13T06:30:31.000Z"
+  },
+  {
+    "_id": "evt_seed_14_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10014",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 38,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T06:48:56.000Z"
+  },
+  {
+    "_id": "evt_seed_15_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10015",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 111,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T06:28:10.000Z"
+  },
+  {
+    "_id": "evt_seed_15_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10015",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 53,
+    "parametros": {},
+    "timestamp": "2026-10-13T06:38:12.000Z"
+  },
+  {
+    "_id": "evt_seed_15_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10015",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 94,
+    "parametros": {
+      "tensao_v": "12.09",
+      "corrente_ma": "493"
+    },
+    "timestamp": "2026-10-13T06:54:23.000Z"
+  },
+  {
+    "_id": "evt_seed_15_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10015",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 180,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T07:05:28.000Z"
+  },
+  {
+    "_id": "evt_seed_16_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10016",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 158,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T07:02:41.000Z"
+  },
+  {
+    "_id": "evt_seed_16_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10016",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 76,
+    "parametros": {},
+    "timestamp": "2026-10-13T07:05:57.000Z"
+  },
+  {
+    "_id": "evt_seed_16_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10016",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {
+      "tensao_v": "11.83",
+      "corrente_ma": "488"
+    },
+    "timestamp": "2026-10-13T07:15:04.000Z"
+  },
+  {
+    "_id": "evt_seed_16_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10016",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 44,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T07:30:45.000Z"
+  },
+  {
+    "_id": "evt_seed_17_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10017",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 88,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T07:09:11.000Z"
+  },
+  {
+    "_id": "evt_seed_17_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10017",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 140,
+    "parametros": {},
+    "timestamp": "2026-10-13T07:26:07.000Z"
+  },
+  {
+    "_id": "evt_seed_17_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10017",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 93,
+    "parametros": {
+      "tensao_v": "12.16",
+      "corrente_ma": "503"
+    },
+    "timestamp": "2026-10-13T07:42:57.000Z"
+  },
+  {
+    "_id": "evt_seed_17_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10017",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 87,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T07:46:59.000Z"
+  },
+  {
+    "_id": "evt_seed_18_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10018",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 87,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T07:42:48.000Z"
+  },
+  {
+    "_id": "evt_seed_18_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10018",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 87,
+    "parametros": {},
+    "timestamp": "2026-10-13T07:47:43.000Z"
+  },
+  {
+    "_id": "evt_seed_18_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10018",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 87,
+    "parametros": {
+      "tensao_v": "12.12",
+      "corrente_ma": "493"
+    },
+    "timestamp": "2026-10-13T08:04:13.000Z"
+  },
+  {
+    "_id": "evt_seed_18_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10018",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 172,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T08:26:29.000Z"
+  },
+  {
+    "_id": "evt_seed_19_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10019",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 75,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T08:12:38.000Z"
+  },
+  {
+    "_id": "evt_seed_19_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10019",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 171,
+    "parametros": {},
+    "timestamp": "2026-10-13T08:32:31.000Z"
+  },
+  {
+    "_id": "evt_seed_19_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10019",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 94,
+    "parametros": {
+      "tensao_v": "12.00",
+      "corrente_ma": "496"
+    },
+    "timestamp": "2026-10-13T08:39:41.000Z"
+  },
+  {
+    "_id": "evt_seed_19_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10019",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 85,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T08:45:37.000Z"
+  },
+  {
+    "_id": "evt_seed_20_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10020",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 110,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T08:34:36.000Z"
+  },
+  {
+    "_id": "evt_seed_20_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10020",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 62,
+    "parametros": {},
+    "timestamp": "2026-10-13T08:38:07.000Z"
+  },
+  {
+    "_id": "evt_seed_20_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10020",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 141,
+    "parametros": {
+      "tensao_v": "12.12",
+      "corrente_ma": "506"
+    },
+    "timestamp": "2026-10-13T08:49:13.000Z"
+  },
+  {
+    "_id": "evt_seed_20_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10020",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 102,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T09:06:12.000Z"
+  },
+  {
+    "_id": "evt_seed_21_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10021",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 97,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T09:06:45.000Z"
+  },
+  {
+    "_id": "evt_seed_21_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10021",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 142,
+    "parametros": {},
+    "timestamp": "2026-10-13T09:28:11.000Z"
+  },
+  {
+    "_id": "evt_seed_21_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10021",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 167,
+    "parametros": {
+      "tensao_v": "11.83",
+      "corrente_ma": "496"
+    },
+    "timestamp": "2026-10-13T09:39:09.000Z"
+  },
+  {
+    "_id": "evt_seed_21_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10021",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 78,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T09:42:41.000Z"
+  },
+  {
+    "_id": "evt_seed_22_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10022",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 159,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T09:36:12.000Z"
+  },
+  {
+    "_id": "evt_seed_22_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10022",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 86,
+    "parametros": {},
+    "timestamp": "2026-10-13T09:48:18.000Z"
+  },
+  {
+    "_id": "evt_seed_22_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10022",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 55,
+    "parametros": {
+      "tensao_v": "12.18",
+      "corrente_ma": "488"
+    },
+    "timestamp": "2026-10-13T10:08:14.000Z"
+  },
+  {
+    "_id": "evt_seed_22_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10022",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 77,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T10:15:50.000Z"
+  },
+  {
+    "_id": "evt_seed_23_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10023",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 53,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T09:42:22.000Z"
+  },
+  {
+    "_id": "evt_seed_23_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10023",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {},
+    "timestamp": "2026-10-13T10:03:29.000Z"
+  },
+  {
+    "_id": "evt_seed_23_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10023",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 92,
+    "parametros": {
+      "tensao_v": "11.85",
+      "corrente_ma": "488"
+    },
+    "timestamp": "2026-10-13T10:12:19.000Z"
+  },
+  {
+    "_id": "evt_seed_23_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10023",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T10:28:44.000Z"
+  },
+  {
+    "_id": "evt_seed_24_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10024",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 137,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T10:21:51.000Z"
+  },
+  {
+    "_id": "evt_seed_24_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10024",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 59,
+    "parametros": {},
+    "timestamp": "2026-10-13T10:28:09.000Z"
+  },
+  {
+    "_id": "evt_seed_24_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10024",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 41,
+    "parametros": {
+      "tensao_v": "11.91",
+      "corrente_ma": "489"
+    },
+    "timestamp": "2026-10-13T10:48:08.000Z"
+  },
+  {
+    "_id": "evt_seed_24_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10024",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 63,
+    "parametros": {
+      "embalagem": "CAIXA_P"
+    },
+    "timestamp": "2026-10-13T10:57:08.000Z"
+  },
+  {
+    "_id": "evt_seed_25_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10025",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 50,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T10:37:18.000Z"
+  },
+  {
+    "_id": "evt_seed_25_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10025",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 40,
+    "parametros": {},
+    "timestamp": "2026-10-13T10:57:44.000Z"
+  },
+  {
+    "_id": "evt_seed_25_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10025",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 40,
+    "parametros": {
+      "tensao_v": "12.06",
+      "corrente_ma": "520"
+    },
+    "timestamp": "2026-10-13T11:06:08.000Z"
+  },
+  {
+    "_id": "evt_seed_25_4",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10025",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 121,
+    "parametros": {
+      "embalagem": "CAIXA_M"
+    },
+    "timestamp": "2026-10-13T11:20:27.000Z"
+  },
+  {
+    "_id": "evt_seed_26_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10026",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 120,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T11:10:20.000Z"
+  },
+  {
+    "_id": "evt_seed_26_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10026",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 177,
+    "parametros": {},
+    "timestamp": "2026-10-13T11:14:42.000Z"
+  },
+  {
+    "_id": "evt_seed_27_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10027",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 72,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T11:42:42.000Z"
+  },
+  {
+    "_id": "evt_seed_27_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10027",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 67,
+    "parametros": {},
+    "timestamp": "2026-10-13T11:58:23.000Z"
+  },
+  {
+    "_id": "evt_seed_27_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10027",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 32,
+    "parametros": {
+      "tensao_v": "12.02",
+      "corrente_ma": "500"
+    },
+    "timestamp": "2026-10-13T12:00:32.000Z"
+  },
+  {
+    "_id": "evt_seed_28_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10028",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 50,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T11:53:27.000Z"
+  },
+  {
+    "_id": "evt_seed_29_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10029",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 137,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T12:10:30.000Z"
+  },
+  {
+    "_id": "evt_seed_29_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10029",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 173,
+    "parametros": {},
+    "timestamp": "2026-10-13T12:15:45.000Z"
+  },
+  {
+    "_id": "evt_seed_29_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10029",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 134,
+    "parametros": {
+      "tensao_v": "12.04",
+      "corrente_ma": "489"
+    },
+    "timestamp": "2026-10-13T12:27:18.000Z"
+  },
+  {
+    "_id": "evt_seed_31_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10031",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 152,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T13:08:12.000Z"
+  },
+  {
+    "_id": "evt_seed_31_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10031",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 168,
+    "parametros": {},
+    "timestamp": "2026-10-13T13:20:14.000Z"
+  },
+  {
+    "_id": "evt_seed_31_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10031",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 166,
+    "parametros": {
+      "tensao_v": "12.09",
+      "corrente_ma": "516"
+    },
+    "timestamp": "2026-10-13T13:33:32.000Z"
+  },
+  {
+    "_id": "evt_seed_33_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10033",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 115,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T13:56:12.000Z"
+  },
+  {
+    "_id": "evt_seed_33_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10033",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 121,
+    "parametros": {},
+    "timestamp": "2026-10-13T13:59:43.000Z"
+  },
+  {
+    "_id": "evt_seed_33_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10033",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 134,
+    "parametros": {
+      "tensao_v": "11.84",
+      "corrente_ma": "489"
+    },
+    "timestamp": "2026-10-13T14:14:28.000Z"
+  },
+  {
+    "_id": "evt_seed_34_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10034",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 154,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T14:33:25.000Z"
+  },
+  {
+    "_id": "evt_seed_34_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10034",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 95,
+    "parametros": {},
+    "timestamp": "2026-10-13T14:40:52.000Z"
+  },
+  {
+    "_id": "evt_seed_35_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10035",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 147,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T14:40:27.000Z"
+  },
+  {
+    "_id": "evt_seed_35_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10035",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 101,
+    "parametros": {
+      "motivo": "Falha no teste elétrico"
+    },
+    "timestamp": "2026-10-13T14:58:05.000Z"
+  },
+  {
+    "_id": "evt_seed_36_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10036",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 34,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T15:14:28.000Z"
+  },
+  {
+    "_id": "evt_seed_36_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10036",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 90,
+    "parametros": {},
+    "timestamp": "2026-10-13T15:17:30.000Z"
+  },
+  {
+    "_id": "evt_seed_37_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10037",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 93,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T15:39:34.000Z"
+  },
+  {
+    "_id": "evt_seed_38_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10038",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 66,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T16:01:30.000Z"
+  },
+  {
+    "_id": "evt_seed_40_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10040",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_03",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 91,
+    "parametros": {
+      "inspecao_visual": "OK"
+    },
+    "timestamp": "2026-10-13T17:00:39.000Z"
+  },
+  {
+    "_id": "evt_seed_40_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10040",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 134,
+    "parametros": {},
+    "timestamp": "2026-10-13T17:21:31.000Z"
+  },
+  {
+    "_id": "evt_2b83ed8a",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10030",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 210041,
+    "parametros": {},
+    "timestamp": "2026-10-15T22:54:39.202Z"
+  },
+  {
+    "_id": "evt_a602f000",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10030",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 23,
+    "parametros": {},
+    "timestamp": "2026-10-15T22:55:01.905Z"
+  },
+  {
+    "_id": "evt_351629d0",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10032",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 2627710,
+    "parametros": {},
+    "timestamp": "2026-11-12T23:17:10.284Z"
+  },
+  {
+    "_id": "evt_59fcd4ba",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10032",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 33,
+    "parametros": {},
+    "timestamp": "2026-11-12T23:17:42.910Z"
+  },
+  {
+    "_id": "evt_27a880e1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10032",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 17,
+    "parametros": {},
+    "timestamp": "2026-11-12T23:18:00.264Z"
+  },
+  {
+    "_id": "evt_1ea3335f",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10036",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 2620836,
+    "parametros": {
+      "motivo": "ruim"
+    },
+    "timestamp": "2026-11-12T23:18:06.248Z"
+  },
+  {
+    "_id": "evt_15b38466",
+    "tenant_id": "tenant_alfa",
+    "numero_serie": "SN-BR-10032",
+    "estacao_id": "EST_04",
+    "operador_id": "OP_VIRTUAL_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 11,
+    "parametros": {},
+    "timestamp": "2026-11-12T23:18:11.004Z"
+  }
+]

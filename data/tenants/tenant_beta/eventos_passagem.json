@@ -1,0 +1,462 @@
+[
+  {
+    "_id": "evt_859ee273",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-09",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 50,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:12.476Z"
+  },
+  {
+    "_id": "evt_f7319476",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-18",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 62,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:12.778Z"
+  },
+  {
+    "_id": "evt_303e3b69",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-19",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 66,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:13.081Z"
+  },
+  {
+    "_id": "evt_91808c5f",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-09",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 26,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:13.385Z"
+  },
+  {
+    "_id": "evt_2eb454a5",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-06",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 23,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:13.690Z"
+  },
+  {
+    "_id": "evt_000aef43",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-04",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 23,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:13.994Z"
+  },
+  {
+    "_id": "evt_2bf6c7d9",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-03",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 37,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:14.298Z"
+  },
+  {
+    "_id": "evt_a2a90a23",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-06",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 20,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:14.602Z"
+  },
+  {
+    "_id": "evt_98dd8ed4",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-12",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 45,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:14.906Z"
+  },
+  {
+    "_id": "evt_b71c8291",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-12",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 79,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:15.211Z"
+  },
+  {
+    "_id": "evt_fc7d1ca4",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-10",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 23,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:15.515Z"
+  },
+  {
+    "_id": "evt_04af02f0",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-09",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 56,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:15.818Z"
+  },
+  {
+    "_id": "evt_da33b261",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-13",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 36,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:16.122Z"
+  },
+  {
+    "_id": "evt_d9267e40",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-03",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 66,
+    "parametros": {
+      "origem": "SIMULADOR",
+      "motivo": "Falha no teste elétrico"
+    },
+    "timestamp": "2026-10-15T22:51:16.426Z"
+  },
+  {
+    "_id": "evt_59623687",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-18",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 42,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:16.730Z"
+  },
+  {
+    "_id": "evt_38961a54",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-08",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 73,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:17.034Z"
+  },
+  {
+    "_id": "evt_11ea8032",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-07",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 63,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:17.337Z"
+  },
+  {
+    "_id": "evt_75ef44e9",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-10",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 53,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:17.641Z"
+  },
+  {
+    "_id": "evt_bd7e6329",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-12",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 26,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:17.945Z"
+  },
+  {
+    "_id": "evt_c5d7a89a",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-10",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 54,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:18.249Z"
+  },
+  {
+    "_id": "evt_e749f004",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-08",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 49,
+    "parametros": {
+      "origem": "SIMULADOR",
+      "motivo": "Componente ausente"
+    },
+    "timestamp": "2026-10-15T22:51:18.553Z"
+  },
+  {
+    "_id": "evt_71d910ad",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-01",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 76,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:18.856Z"
+  },
+  {
+    "_id": "evt_aaea9054",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-01",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 78,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:19.160Z"
+  },
+  {
+    "_id": "evt_72153e7e",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-19",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 79,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:19.464Z"
+  },
+  {
+    "_id": "evt_2da87da3",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-07",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 54,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:19.769Z"
+  },
+  {
+    "_id": "evt_d5ef14e8",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-04",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 27,
+    "parametros": {
+      "origem": "SIMULADOR",
+      "motivo": "Solda fria"
+    },
+    "timestamp": "2026-10-15T22:51:20.074Z"
+  },
+  {
+    "_id": "evt_800292f8",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-01",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 43,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:20.378Z"
+  },
+  {
+    "_id": "evt_790f552e",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-13",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 57,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:20.682Z"
+  },
+  {
+    "_id": "evt_cdc89564",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-19",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 75,
+    "parametros": {
+      "origem": "SIMULADOR",
+      "motivo": "Solda fria"
+    },
+    "timestamp": "2026-10-15T22:51:20.986Z"
+  },
+  {
+    "_id": "evt_cd8201bd",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-07",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 67,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:21.290Z"
+  },
+  {
+    "_id": "evt_1e46a718",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-17",
+    "estacao_id": "EST_01",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 68,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:21.594Z"
+  },
+  {
+    "_id": "evt_001412b8",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-06",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_01",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 64,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:21.898Z"
+  },
+  {
+    "_id": "evt_7957aae5",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-13",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 56,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:22.202Z"
+  },
+  {
+    "_id": "evt_b0b59d2e",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-17",
+    "estacao_id": "EST_02",
+    "operador_id": "OP_BETA_02",
+    "resultado": "APROVADO",
+    "tempo_ciclo_segundos": 30,
+    "parametros": {
+      "origem": "SIMULADOR"
+    },
+    "timestamp": "2026-10-15T22:51:22.506Z"
+  },
+  {
+    "_id": "evt_b20d1586",
+    "tenant_id": "tenant_beta",
+    "numero_serie": "SN-SIM-MVA4UMXO-17",
+    "estacao_id": "EST_03",
+    "operador_id": "OP_BETA_01",
+    "resultado": "REPROVADO",
+    "tempo_ciclo_segundos": 22,
+    "parametros": {
+      "origem": "SIMULADOR",
+      "motivo": "Avaria visual"
+    },
+    "timestamp": "2026-10-15T22:51:22.810Z"
+  }
+]

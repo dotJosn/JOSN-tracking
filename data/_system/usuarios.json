@@ -1,0 +1,56 @@
+[
+  {
+    "_id": "OP_VIRTUAL_01",
+    "tenant_id": "tenant_alfa",
+    "nome": "Ana Souza",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_VIRTUAL_02",
+    "tenant_id": "tenant_alfa",
+    "nome": "Bruno Lima",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_VIRTUAL_03",
+    "tenant_id": "tenant_alfa",
+    "nome": "Carla Mendes",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "GES_ALFA_01",
+    "tenant_id": "tenant_alfa",
+    "nome": "Diego Rocha",
+    "papel": "GESTOR"
+  },
+  {
+    "_id": "OP_BETA_01",
+    "tenant_id": "tenant_beta",
+    "nome": "Eva Martins",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_BETA_02",
+    "tenant_id": "tenant_beta",
+    "nome": "Felipe Costa",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_JOSN_01",
+    "tenant_id": "tenant_josn",
+    "nome": "Adrian",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_JOSN_02",
+    "tenant_id": "tenant_josn",
+    "nome": "Allan",
+    "papel": "OPERADOR"
+  },
+  {
+    "_id": "OP_JOSN_03",
+    "tenant_id": "tenant_josn",
+    "nome": "Gustavo",
+    "papel": "OPERADOR"
+  }
+]

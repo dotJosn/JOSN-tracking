@@ -1,0 +1,567 @@
+{
+  "saved_at": "2026-10-30T23:15:49.855Z",
+  "app_type": "Architect",
+  "payload": {
+    "inputs": {
+      "application_type": "api",
+      "language": "nodejs-typescript",
+      "target_repo_url": "https://github.com/dotJosn/JOSN-tracking.git",
+      "service_definition_json": "",
+      "business_description": "Garantir rastreabilidade unitária e conformidade de processo numa linha de montagem: impedir que peça avance sem cumprir etapa obrigatória, conter refugo na estação onde foi detectado, expor WIP em tempo real e responder a recall pelo lote do insumo. Tudo 100% digital, sem periféricos físicos, multi-tenant.\n\nUsuários\n- Operador de produção — processa a fila do seu posto, aprova ou reprova itens, registra insumos.\n- Gestor/supervisor — acompanha WIP, gargalos e refugo no Andon; dispara o simulador.\n- Analista de qualidade — investiga um item: timeline completa e genealogia de insumos.\n- Administrador SaaS — cadastra tenants, usuários e roteiros (hoje só via seed, sem tela).\n- Simulador de linha (ator sistêmico) — substitui coletores/sensores, gerando movimento real na linha.\n\nNenhum é autenticado no MVP: tenant, posto e operador são seletores no cabeçalho, declarativos.\n\nFluxo principal (apontamento)\n1. Cria-se a OP (nº de série único por tenant) → nasce AGUARDANDO na primeira estação.\n2. O operador seleciona o item da fila e aprova.\n3. O servidor valida 10 condições em ordem fixa — destaque para o Poka-Yoke: etapa N exige evento APROVADO em N−1, senão 422 Etapa obrigatória pendente: EST_XX.\n4. Grava evento imutável (append-only, com operador, tempo de ciclo e parâmetros), depois a genealogia, depois o estado consolidado.\n5. Aprovado → avança para a próxima estação, ou FINALIZADO se não houver próxima. Reprovado (motivo obrigatório) → REFUGO + bloqueado, e nenhum apontamento é mais aceito.\n\nIntegrações\n- Externas: nenhuma. Sem ERP, WMS, PLM, IdP ou mensageria — o sistema é autossuficiente em execução.\n- Internas: SPA → API via HTTP/JSON com header x-tenant-id (polling de 2 s); simulador → motor de regras (passa pelas mesmas validações, por isso só gera dado válido); serviços → ITrackingRepository, o ponto único de troca de persistência (JSON hoje, Mongo depois); seed → data/ (destrutivo).",
+      "business_rules": "1. Cada item tem um número de série que não se repete dentro da mesma empresa — mas a mesma série pode existir em outra empresa, sem conflito.\n2. Todo item nasce aguardando na primeira estação do roteiro. Se a empresa não tem roteiro configurado, não é possível criar item.\n\nProteções do processo\n3. Poka-Yoke: ninguém aponta a etapa 3 se a etapa 2 não foi aprovada. Vale também para reprovar. Exceções: a primeira estação (não tem anterior) e etapas marcadas como não obrigatórias.\n4. Item reprovado está morto para o sistema: nenhum apontamento é aceito, em nenhuma estação. Não existe desbloqueio nesta versão.\n5. Item já finalizado também não aceita mais nada.\n6. Não se aprova o mesmo item duas vezes na mesma estação.\n7. Reprovar exige motivo escrito. Sem motivo, não passa.\n8. Em estações de montagem, aprovar exige informar ao menos um insumo (tipo do componente + série/lote). Para reprovar, não é exigido.\n\nO que acontece depois do apontamento\n9. Aprovou: o item vai para a estação seguinte. Se não houver seguinte, está finalizado e sai da linha.\n10. Reprovou: o item vira refugo, fica bloqueado e permanece na estação onde o defeito foi encontrado, com o motivo registrado junto ao número da estação.\n11. O tempo de ciclo é o intervalo desde a passagem anterior do item. Nunca negativo.\n12. A trilha nunca é alterada. Eventos só são acrescentados — nada é editado ou apagado. Consequência honesta: um apontamento errado fica registrado para sempre.\n\nSeparação entre clientes\n13. Cada empresa só vê e só toca nos próprios dados. Não há consulta que cruze empresas.\n14. Empresa suspensa não opera.\n\nFila e painel\n15. Está na fila de um posto o item que: está naquela estação, não está bloqueado e não está finalizado. A ordem é por quem espera há mais tempo (FIFO).\n16. Genealogia só é gravada em aprovação, vinculada à estação onde o insumo foi consumido. Insumo com campo em branco é ignorado.\n19. No painel, as colunas Finalizados e Refugo mostram os 20 mais recentes — mas o total exibido é o número real, completo.",
+      "generate_das": true,
+      "generate_fsd": true,
+      "unit_tests": true,
+      "integration_tests": false,
+      "e2e_tests_cypress": false,
+      "e2e_tests_playwright": true,
+      "postman_collection": true,
+      "sonar": false,
+      "swagger": true,
+      "continuous_integration": true,
+      "ci_tool": "github-actions",
+      "continuous_deploy": false,
+      "deploy_tool": "Kubernetes"
+    },
+    "ciItems": {
+      "lint_and_format": true,
+      "static_analysis": true,
+      "security_scan_sast": true,
+      "dependency_scan": true,
+      "secret_scan": true,
+      "dast_scan": false,
+      "iac_scan": false,
+      "container_image_scan": true,
+      "license_compliance": false,
+      "sbom_generation": false,
+      "unit_tests_gate": true,
+      "integration_tests_gate": false,
+      "mutation_tests": false,
+      "quality_gate": true
+    },
+    "cdItems": {
+      "smoke_tests_post_deploy": true,
+      "healthcheck_verification": true,
+      "db_migration_automation": true,
+      "canary_strategy": false,
+      "blue_green_strategy": false,
+      "auto_rollback": true,
+      "progressive_delivery": false,
+      "feature_flags": false,
+      "traffic_split_validation": false,
+      "backup_before_release": true,
+      "runbook_link_required": true,
+      "observability_validation": true,
+      "manual_approval_production": true
+    },
+    "serviceName": "JOSN-rastreamento",
+    "serviceDescription": "rastreamento de peças e produção",
+    "domains": [
+      {
+        "name": "usuario",
+        "description": "Catálogo de operadores e gestores de cada empresa cliente.",
+        "business_rules": "sempre filtrados pelo tenant do contexto · papel define a intenção de permissão, mas não restringe operação no MVP (sem autenticação) · o simulador sorteia apenas usuários com papel OPERADOR.",
+        "resource_name": "Usuario",
+        "fields": [
+          {
+            "name": "_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "tenant_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "nome",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "papel",
+            "type": "string",
+            "required": true
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "/usuario",
+            "summary": "Lista operadores e gestores do tenant"
+          }
+        ]
+      },
+      {
+        "name": "estacao",
+        "description": "Roteiro da linha — sequência obrigatória de etapas de produção, configurada por tenant.",
+        "business_rules": "a ordem vem de ordem_sequencial, não da ordem no arquivo · proxima_estacao_padrao nulo marca o fim do roteiro · obrigatorio falso desativa o Poka-Yoke daquela etapa · registra_insumos verdadeiro torna a genealogia obrigatória na aprovação · somente leitura pela API",
+        "resource_name": "Estacao",
+        "fields": [
+          {
+            "name": "_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "nome",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "ordem_sequencial",
+            "type": "integer",
+            "required": true
+          },
+          {
+            "name": "obrigatorio",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "name": "proxima_estacao_padrao",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "registra_insumos",
+            "type": "boolean",
+            "required": false
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "/estacao",
+            "summary": "Lista o roteiro ordenado por sequência"
+          },
+          {
+            "method": "GET",
+            "path": "/estacao/{id}",
+            "summary": "Buscar estacao por ID"
+          },
+          {
+            "method": "GET",
+            "path": "/estacao/{id}",
+            "summary": " /estacao/{id}/fila -> Fila do posto, mais antigos primeiro"
+          }
+        ]
+      },
+      {
+        "name": "ordem",
+        "description": "Estado consolidado de cada item na linha (WIP). Projeção derivada da trilha de eventos.",
+        "business_rules": "número de série único por tenant · item nasce AGUARDANDO na primeira estação do roteiro · aprovação avança para a próxima estação ou finaliza se não houver · reprovação marca REFUGO, bloqueia e mantém a estação onde o defeito foi detectado · item bloqueado ou finalizado não aceita apontamento · a fila de um posto são os itens naquela estação, não bloqueados e não finalizados, em ordem FIFO.",
+        "resource_name": "OrdemProducao",
+        "fields": [
+          {
+            "name": "numero_serie",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "modelo",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "lote",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "status_atual",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "estacao_atual_id",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "estacao_atual_nome",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "ultima_atualizacao",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "bloqueado",
+            "type": "boolean",
+            "required": true
+          },
+          {
+            "name": "motivo_bloqueio",
+            "type": "string",
+            "required": false
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "/ordem",
+            "summary": "Lista todos os itens do tenant"
+          },
+          {
+            "method": "POST",
+            "path": "/ordem",
+            "summary": "Cria o item na primeira estação"
+          },
+          {
+            "method": "GET",
+            "path": "/ordem",
+            "summary": "/ordem/andon -> WIP por estação, finalizados e refugos"
+          }
+        ]
+      },
+      {
+        "name": "apontamento",
+        "description": "Trilha imutável de passagens por estação. É a fonte da verdade do sistema.",
+        "business_rules": "Poka-Yoke — a etapa N exige evento APROVADO na etapa N−1 obrigatória, senão 422 \"Etapa obrigatória pendente: EST_XX\" · não se aprova duas vezes na mesma estação · reprovação exige motivo · tempo de ciclo é a diferença para o evento anterior, nunca negativo · append-only: nenhum evento é alterado ou removido.",
+        "resource_name": "EventoPassagem",
+        "fields": [
+          {
+            "name": "numero_serie",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "estacao_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "operador_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "resultado",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "motivo",
+            "type": "string",
+            "required": false
+          },
+          {
+            "name": "parametros",
+            "type": "array",
+            "required": false
+          },
+          {
+            "name": "insumos",
+            "type": "array",
+            "required": false
+          },
+          {
+            "name": "tempo_ciclo_segundos",
+            "type": "integer",
+            "required": false
+          },
+          {
+            "name": "timestamp",
+            "type": "timestamp",
+            "required": true
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "/apontamento",
+            "summary": "Registra a passagem (aprova ou reprova)"
+          },
+          {
+            "method": "GET",
+            "path": "/apontamento/{id}",
+            "summary": "/apontamento/{numeroSerie} -> Rastreabilidade: item, timeline e genealogia"
+          }
+        ]
+      },
+      {
+        "name": "genealogia",
+        "description": "Vínculo entre o produto e os insumos nele consumidos. Base da resposta a recall.",
+        "business_rules": "registrada somente em aprovação, vinculada à estação do apontamento · estação com registra_insumos exige ao menos um insumo válido · insumo com campo em branco é descartado silenciosamente · reprovação nunca gera genealogia.",
+        "resource_name": "Genealogia",
+        "fields": [
+          {
+            "name": "componente_tipo",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "numero_serie_ou_lote_filho",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "numero_serie_pai",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "estacao_id",
+            "type": "string",
+            "required": true
+          },
+          {
+            "name": "registrado_em",
+            "type": "timestamp",
+            "required": true
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "/genealogia",
+            "summary": "Busca reversa: produtos que receberam um lote de insumo"
+          }
+        ]
+      },
+      {
+        "name": "",
+        "description": "",
+        "business_rules": "",
+        "resource_name": "",
+        "fields": [
+          {
+            "name": "",
+            "type": "string",
+            "required": true
+          }
+        ],
+        "endpoints": [
+          {
+            "method": "GET",
+            "path": "",
+            "summary": ""
+          }
+        ]
+      }
+    ],
+    "authType": "oauth2",
+    "authRequired": true,
+    "databaseType": "mongodb",
+    "migrationTool": "none",
+    "minTestCoverage": 70,
+    "observabilityLogs": true,
+    "observabilityMetrics": true,
+    "integrations": [
+      {
+        "name": "",
+        "type": ""
+      }
+    ],
+    "createFrontend": true,
+    "frontendTech": "react",
+    "frontendTheme": "Fluxos esperados  Posto do Operador (tela padrão) — operador escolhe posto e nome no cabeçalho → fila carrega e atualiza sozinha → \"Processar Próximo\" ou clique no item preenche a série → Aprovar/Reprovar → faixa de feedback + fila recarrega. Na primeira estação, aparece também o formulário \"Nova OP\". Em estação de montagem, aparece o bloco de insumos.  Andon — Kanban com uma coluna por estação, na ordem do roteiro, mais Finalizados e Refugo. Clique num cartão abre o detalhe do item em modal.  Rastreabilidade — digita a série (com sugestões) → resumo + timeline + tabela de genealogia.  Simulação — botão no cabeçalho, disponível em qualquer tela; aviso temporário de 4 s.  Troca de tenant — recarrega roteiro e operadores e remonta a tela inteira, sem resíduo do tenant anterior.  Identidade visual  ┌──────────────────┬───────────────────┬─────────────────────────────┐ │      Token       │       Valor       │             Uso             │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --header         │ #141a26           │ Barra superior              │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --bg / --card    │ #f4f5f7 / #fff    │ Fundo e cartões             │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --text / --muted │ #1d2330 / #6b7280 │ Texto e apoio               │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --primary        │ #2453d6           │ Ações, WIP, badge           │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --ok / --ok-bg   │ #138a4b / #e3f6ec │ Aprovado, finalizado        │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ --nok / --nok-bg │ #c62828 / #fdeaea │ Reprovado, refugo, bloqueio │ ├──────────────────┼───────────────────┼─────────────────────────────┤ │ Âmbar            │ #f59e0b           │ Só o botão de simulação     │ └──────────────────┴───────────────────┴─────────────────────────────┘  Tipografia: system-ui na interface, monoespaçada para todo número de série (campo, fila, cartões, insumos). Raio 6px em controles, 10px em cartões. Largura máxima 1400px.  Componentes obrigatórios  - Header global — marca, 3 abas, seletores de Tenant/Posto/Operador alinhados à direita, botão de simulação. - Faixa de feedback — verde ou vermelha, texto em negrito, borda de 2px, acima do formulário. - Campo de série — 20px, monoespaçado, confirma com Enter. - Botões Aprovar / Reprovar — 18px, padding 14px, lado a lado, ocupando a largura; verde e vermelho. - Fila do posto — lista com badge de contagem, altura máxima 360px com rolagem, item clicável e com estado selecionado. - Coluna Kanban — cabeçalho com EST_XX + nome + contagem WIP em 28px; colunas Finalizados e Refugo com fundo próprio. - Cartão de peça — monoespaçado, borda esquerda de 4px colorida por estado (azul/verde/vermelho), clicável. - Modal — máx. 760px, fecha por Esc, clique fora e botão com aria-label. - Timeline — linha vertical com marcadores circulares verde/vermelho por resultado. - Chip de status — pílula colorida por status_atual e por resultado. - Estados vazios — texto explicativo, nunca área em branco.  Observações de experiência  O que está bem resolvido: a reprovação usa faixa vermelha mesmo sendo sucesso — a operação deu certo, mas o desfecho exige atenção. Erro e sucesso se distinguem por cor e texto, nunca só por cor. Campos aparecem só onde fazem sentido (insumos, Nova OP), reduzindo carga cognitiva. Falha de rede preserva o conteúdo já carregado em vez de piscar para vazio.  O que falta, em ordem de impacto:  1. aria-live nas faixas de feedback. A mensagem aparece visualmente e passa silenciosa para leitor de tela — e é justamente onde está a informação crítica. 2. Gerenciamento de foco no modal. Sem mover o foco ao abrir nem focus trap, a navegação por teclado escapa do diálogo. 3. Rótulos reais nos campos. Vários usam só placeholder, que some ao digitar. 4. Contraste não auditado contra WCAG AA — suspeita principal nos chips de status e no --muted sobre fundo claro. 5. Nada responsivo abaixo de 1366px. O grid do Posto é fixo em 1fr 340px e o Kanban rola horizontalmente.  E uma de operação, não de acessibilidade: o posto é otimizado para teclado (Enter aprova), mas não há confirmação na reprovação. Um Enter fora de hora não refuga nada — reprovar exige clique e motivo —, porém o inverso vale: aprovar é rápido demais e irreversível, já que a trilha é imutável. Se aparecer erro de operador na prática, é aqui.",
+    "frontendDesignStyle": "corporativo",
+    "frontendUiThemeMode": "dark",
+    "frontendFontFamily": "Inter",
+    "frontendFontColor": "#E5E7EB",
+    "frontendFieldStyle": "modern-saas",
+    "frontendButtonStyle": "primary",
+    "frontendButtonColor": "#26a269",
+    "frontendButtonTextColor": "#5e5c64",
+    "frontendMenuType": "moderno-saas",
+    "frontendAccessibility": true,
+    "frontendResponsive": true,
+    "frontendUploadSupport": true,
+    "frontendPalette": [],
+    "frontendPaletteDrafts": [],
+    "frontendLanguages": [],
+    "frontendScreens": [
+      {
+        "name": "login",
+        "label": "Tela Login",
+        "route": "/login",
+        "domain_name": "usuario",
+        "components": [
+          {
+            "type": "title",
+            "label": "Login",
+            "element_id": "login-title",
+            "element_name": "loginTitle",
+            "element_class": "screen-title",
+            "items": []
+          },
+          {
+            "type": "input",
+            "label": "Usuário",
+            "element_id": "login-username",
+            "element_name": "username",
+            "element_class": "input-username",
+            "items": []
+          },
+          {
+            "type": "input",
+            "label": "Senha",
+            "element_id": "login-password",
+            "element_name": "password",
+            "element_class": "input-password",
+            "items": []
+          },
+          {
+            "type": "button",
+            "label": "Entrar",
+            "element_id": "login-submit",
+            "element_name": "submitLogin",
+            "element_class": "btn-login",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "home",
+        "label": "Tela Home",
+        "route": "/home",
+        "domain_name": "usuario",
+        "components": [
+          {
+            "type": "title",
+            "label": "Home",
+            "element_id": "home-title",
+            "element_name": "homeTitle",
+            "element_class": "screen-title",
+            "items": []
+          },
+          {
+            "type": "menu",
+            "label": "Menu Principal",
+            "element_id": "home-menu",
+            "element_name": "mainMenu",
+            "element_class": "menu-main",
+            "items": [
+              {
+                "label": "Criar Solução",
+                "value": "create-solution"
+              },
+              {
+                "label": "Soluções",
+                "value": "solutions"
+              },
+              {
+                "label": "Health Inspector",
+                "value": "bi"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "labelMode": "externo",
+    "createIac": false,
+    "iacConfig": {
+      "project_name": "orders-platform",
+      "project_type": "api",
+      "functional_description": "Plataforma para gestão de pedidos com alta disponibilidade e rastreabilidade.",
+      "criticality": "alta",
+      "environments": [
+        "dev",
+        "qa",
+        "prod"
+      ],
+      "cloud_provider": "aws",
+      "region": "us-east-1",
+      "multi_region": false,
+      "architecture_strategy": "microservices",
+      "iac_tool": "terraform",
+      "state_management": "s3-dynamodb",
+      "repo_structure": "monorepo",
+      "modularization": "alta",
+      "create_network": true,
+      "network_cidr": "10.20.0.0/16",
+      "subnet_profile": "public-private-isolated",
+      "load_balancer": "alb",
+      "dns": "route53",
+      "cdn": "cloudfront",
+      "compute_type": "containers",
+      "orchestration": "eks",
+      "auto_scaling": true,
+      "cpu_memory": "2 vCPU / 4GB",
+      "database": "postgresql",
+      "database_mode": "multi-az",
+      "storage": "s3",
+      "backup_enabled": true,
+      "backup_retention": "30d",
+      "iam_least_privilege": true,
+      "automatic_roles": true,
+      "secrets_manager": "aws-secrets-manager",
+      "waf_enabled": true,
+      "encryption": "at-rest+in-transit",
+      "compliance": [
+        "lgpd",
+        "soc2"
+      ],
+      "pipeline": "github-actions",
+      "pipeline_strategy": "ci+cd",
+      "branch_strategy": "trunk-based",
+      "deploy_strategy": "blue-green",
+      "logs_stack": "cloudwatch",
+      "metrics_tracing": "Prometheus + OpenTelemetry",
+      "alerts": "pagerduty",
+      "sli_slo_defined": true,
+      "erp": "korp",
+      "external_apis": "payment-gateway, anti-fraud",
+      "messaging": "sqs",
+      "webhooks": true
+    },
+    "moduleNotes": {
+      "main_config": "Protótipo (PoC/MVP) de um MES — a camada que fica entre o ERP e o piso de fábrica. Substitui o controle em papel/planilha de linhas de montagem de pequeno e médio porte. É um SaaS multi-tenant: duas empresas no seed com roteiros diferentes (Alfa, 4 estações; Beta, 3) justamente para provar o isolamento.\n\nRoda hoje em duas portas na máquina do desenvolvedor: API em :3001, web em :5173. Node/TypeScript + Express no backend, React/Vite no front. Persistência em arquivos .json modelados como coleções de documentos, atrás de um Repository Pattern — JSON agora, Mongo depois, sem tocar nas regras. A base semeada é determinística (semente fixa): 41 ordens, 129 eventos e 78 vínculos de genealogia no tenant Alfa.\n\nStakeholders\n\n┌─────────────────────┬──────────────────────────┬─────────────────────┐\n│        Quem         │       O que espera       │    Decide sobre     │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Operador de         │ Apontar rápido, saber    │ — (é quem sofre o   │\n│ produção            │ por que foi recusado     │ atrito)             │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Gestor / supervisor │ Ver gargalo e refugo sem │ Prioridade do Andon │\n│                     │  esperar o fim do turno  │                     │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Analista de         │ Reconstituir a história  │ Requisitos de       │\n│ qualidade           │ de um item               │ rastreabilidade     │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Administrador SaaS  │ Cadastrar clientes e     │ Onboarding de       │\n│                     │ roteiros                 │ tenant              │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Auditoria /         │ Prova de que o roteiro   │ Retenção e          │\n│ certificação        │ foi cumprido             │ imutabilidade       │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Jurídico /          │ Base legal do vínculo    │ DEC-007             │\n│ privacidade         │ operador↔evento          │                     │\n├─────────────────────┼──────────────────────────┼─────────────────────┤\n│ Produto +           │ Hoje, uma pessoa só      │                     │\n│ Engenharia +        │ (você)                   │ Tudo                │\n│ Arquitetura         │                          │                     │\n└─────────────────────┴──────────────────────────┴─────────────────────┘\n\nEssa concentração é a observação organizacional mais relevante: nenhuma decisão passa por revisão independente. Por isso as decisões estão registradas como ADRs com alternativas e consequências — o registro substitui, parcialmente, o revisor que não existe.\n\nRestrições\n\n- Sem periféricos físicos. Toda entrada vem de tela ou do simulador — premissa fundadora, não limitação temporária.\n- Persistência obrigatoriamente em JSON no protótipo, com modelagem de documentos.\n- Eventos imutáveis, append-only.\n- Mensagem Etapa obrigatória pendente: EST_XX é contrato literal — tem teste comparando o texto.\n- Sem autenticação no MVP.\n- Roteiro linear: estação N → N+1. Sem desvio, paralelismo ou retorno.\n- Uma OP = um item unitário. Não há campo de quantidade.\n- Polling de 2 s, não WebSocket.\n- Toda rota operacional exige x-tenant-id.\n\nObservações gerais\n\nO que está sólido: as regras de negócio, cobertas por 8 testes automatizados (Poka-Yoke, bloqueio, isolamento entre tenants, path traversal, 30 escritas concorrentes sem perda). O isolamento é físico — um diretório por tenant, tenantId obrigatório em toda assinatura do repositório —, não um filtro que alguém pode esquecer.\n\nO que merece atenção, em ordem de gravidade:\n\n1. Não é um repositório Git. Sem histórico, sem rollback. Custo de correção: trivial. É o primeiro item.\n2. Sem autenticação. operador_id é forjável, então a trilha registra, mas não prova autoria. Bloqueia qualquer ambiente compartilhado.\n3. Sem backup. RPO infinito: perder o volume é perder tudo. E npm run seed apaga data/ sem confirmação.\n4. Uma instância de API, no máximo. O lock de escrita é um Map em memória; duas instâncias sobre o mesmo data/ perdem documentos. Escalar horizontalmente exige o banco primeiro — é pré-requisito técnico, não otimização.\n5. Leitura é O(n). Cada consulta desserializa a coleção inteira. Com 10 abas de Andon abertas, são ~300 leituras integrais por minuto do arquivo de ordens.\n\nE uma oportunidade barata que vale registrar: a busca reversa por lote de insumo — \"quais produtos receberam o lote X\" — é o caso de uso clássico de recall, os dados já estão todos em genealogia.json, e falta apenas um endpoint e uma tela. Alto valor, esforço baixo.",
+      "service_definition": "Monólito modular, um processo. routes → services → repository, com domain no centro sem importar Express nem fs. Ports & Adapters + Event Sourcing parcial. O apontamento roda todo em memória, por precisar de atomicidade.\n\nBounded contexts\n- Control Plane (tenants, usuarios) — único fora da partição por tenant.\n- Roteiro (estacoes) — configuração, só leitura pela API.\n- Execução/WIP (ordens_producao) — projeção mutável.\n- Auditoria (eventos_passagem) — append-only, fonte da verdade.\n- Genealogia — vínculos pai→insumo.\n\nA fronteira que importa: Auditoria é a autoridade; Execução é projeção por desempenho, reconstruível.\n\nContratos\n- ITrackingRepository: 13 métodos, todos com tenantId na assinatura — esquecer o tenant vira erro de compilação. Não expõe update/delete de evento: a imutabilidade vem da ausência da operação.\n- HTTP: 11 endpoints, envelope {\"erro\": \"...\"}, códigos estáveis (400/403/404/409/422). Sem versionamento de rota.\n- Dados: sem schema_version; campos opcionais evoluem sem migração. tenant_id redundante de propósito — vira chave de partição no Mongo.\n- Etapa obrigatória pendente: EST_XX é contrato literal, testado por igualdade de string.\n\nObservações do domínio\n1. O Poka-Yoke valida contra a trilha, não contra estacao_atual_id — imune a divergência da projeção. Vale a leitura extra.\n2. \"OP\" não é ordem, é item unitário — sem quantidade. Armadilha de comunicação com PCP/ERP.\n3. Estação atual é desnormalizada na OP (evita join a cada 2 s); o nome congela se a estação for renomeada.\n4. As três gravações do apontamento não são transacionais — a ordem é a mitigação; resolve-se com o banco.\n5. O simulador chama TrackingService, não o repositório. Por isso só gera dado válido, e funciona como teste contínuo das regras.",
+      "code_quality": "",
+      "quality_assurance": "",
+      "frontend": "",
+      "devsecops": "",
+      "iac": "",
+      "observability": ""
+    },
+    "obsLogs": true,
+    "obsMetrics": true,
+    "obsTracing": true,
+    "obsAlerts": true,
+    "obsDashboards": true,
+    "obsTools": [
+      "Prometheus",
+      "Grafana"
+    ],
+    "obsMetricsSelected": [
+      "CPU",
+      "latência",
+      "taxa de erro"
+    ],
+    "obsDashboardProfiles": [
+      "técnico",
+      "executivo"
+    ],
+    "qaSettings": {
+      "api_tests": true,
+      "performance_tests": false,
+      "security_tests": false,
+      "run_on_pr": true,
+      "run_on_main": true,
+      "report_tests": true,
+      "report_coverage": true,
+      "smoke_tests": true,
+      "regression_tests": false,
+      "framework": "pytest"
+    },
+    "codeQualitySettings": {
+      "sonar_enabled": false,
+      "sonar_quality_gate": true,
+      "sonar_scan_pr": true,
+      "sonar_scan_main": true,
+      "sonar_coverage_gate": 80,
+      "duplication_max": 3,
+      "max_severity": "major",
+      "block_merge_on_fail": true,
+      "linting": true,
+      "formatter": true,
+      "static_analysis": true
+    }
+  }
+}

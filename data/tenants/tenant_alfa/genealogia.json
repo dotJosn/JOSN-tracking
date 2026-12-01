@@ -1,0 +1,713 @@
+[
+  {
+    "_id": "gen_2001",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-99812",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X100",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T19:15:00Z"
+  },
+  {
+    "_id": "gen_seed_1_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10001",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T00:58:01.000Z"
+  },
+  {
+    "_id": "gen_seed_1_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10001",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T00:58:01.000Z"
+  },
+  {
+    "_id": "gen_seed_2_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10002",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C21",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:19:53.000Z"
+  },
+  {
+    "_id": "gen_seed_2_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10002",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K73",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:19:53.000Z"
+  },
+  {
+    "_id": "gen_seed_2_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10002",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M42",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:19:53.000Z"
+  },
+  {
+    "_id": "gen_seed_3_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10003",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X11",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:51:27.000Z"
+  },
+  {
+    "_id": "gen_seed_3_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10003",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M40",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:51:27.000Z"
+  },
+  {
+    "_id": "gen_seed_3_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10003",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T01:51:27.000Z"
+  },
+  {
+    "_id": "gen_seed_4_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10004",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:23:03.000Z"
+  },
+  {
+    "_id": "gen_seed_4_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10004",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:23:03.000Z"
+  },
+  {
+    "_id": "gen_seed_4_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10004",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:23:03.000Z"
+  },
+  {
+    "_id": "gen_seed_5_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10005",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:28:56.000Z"
+  },
+  {
+    "_id": "gen_seed_5_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10005",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K70",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:28:56.000Z"
+  },
+  {
+    "_id": "gen_seed_6_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10006",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T02:48:23.000Z"
+  },
+  {
+    "_id": "gen_seed_7_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10007",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T03:20:08.000Z"
+  },
+  {
+    "_id": "gen_seed_8_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10008",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T03:56:51.000Z"
+  },
+  {
+    "_id": "gen_seed_8_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10008",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T03:56:51.000Z"
+  },
+  {
+    "_id": "gen_seed_9_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10009",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K72",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T04:04:17.000Z"
+  },
+  {
+    "_id": "gen_seed_9_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10009",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T04:04:17.000Z"
+  },
+  {
+    "_id": "gen_seed_10_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10010",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X11",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T04:43:29.000Z"
+  },
+  {
+    "_id": "gen_seed_10_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10010",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M41",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T04:43:29.000Z"
+  },
+  {
+    "_id": "gen_seed_10_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10010",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C22",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T04:43:29.000Z"
+  },
+  {
+    "_id": "gen_seed_11_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10011",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:01:27.000Z"
+  },
+  {
+    "_id": "gen_seed_11_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10011",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M42",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:01:27.000Z"
+  },
+  {
+    "_id": "gen_seed_11_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10011",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:01:27.000Z"
+  },
+  {
+    "_id": "gen_seed_12_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10012",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:32:36.000Z"
+  },
+  {
+    "_id": "gen_seed_13_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10013",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K72",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:49:55.000Z"
+  },
+  {
+    "_id": "gen_seed_13_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10013",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C21",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T05:49:55.000Z"
+  },
+  {
+    "_id": "gen_seed_14_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10014",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K72",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T06:21:31.000Z"
+  },
+  {
+    "_id": "gen_seed_15_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10015",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X11",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T06:38:12.000Z"
+  },
+  {
+    "_id": "gen_seed_15_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10015",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T06:38:12.000Z"
+  },
+  {
+    "_id": "gen_seed_16_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10016",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C21",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:05:57.000Z"
+  },
+  {
+    "_id": "gen_seed_16_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10016",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:05:57.000Z"
+  },
+  {
+    "_id": "gen_seed_17_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10017",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C22",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:26:07.000Z"
+  },
+  {
+    "_id": "gen_seed_17_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10017",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:26:07.000Z"
+  },
+  {
+    "_id": "gen_seed_17_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10017",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:26:07.000Z"
+  },
+  {
+    "_id": "gen_seed_18_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10018",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:47:43.000Z"
+  },
+  {
+    "_id": "gen_seed_18_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10018",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K72",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:47:43.000Z"
+  },
+  {
+    "_id": "gen_seed_18_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10018",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M41",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T07:47:43.000Z"
+  },
+  {
+    "_id": "gen_seed_19_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10019",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T08:32:31.000Z"
+  },
+  {
+    "_id": "gen_seed_19_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10019",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C21",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T08:32:31.000Z"
+  },
+  {
+    "_id": "gen_seed_20_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10020",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K70",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T08:38:07.000Z"
+  },
+  {
+    "_id": "gen_seed_20_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10020",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T08:38:07.000Z"
+  },
+  {
+    "_id": "gen_seed_20_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10020",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T08:38:07.000Z"
+  },
+  {
+    "_id": "gen_seed_21_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10021",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M40",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T09:28:11.000Z"
+  },
+  {
+    "_id": "gen_seed_21_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10021",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T09:28:11.000Z"
+  },
+  {
+    "_id": "gen_seed_22_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10022",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T09:48:18.000Z"
+  },
+  {
+    "_id": "gen_seed_22_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10022",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K73",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T09:48:18.000Z"
+  },
+  {
+    "_id": "gen_seed_22_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10022",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T09:48:18.000Z"
+  },
+  {
+    "_id": "gen_seed_23_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10023",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K73",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:03:29.000Z"
+  },
+  {
+    "_id": "gen_seed_23_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10023",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M40",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:03:29.000Z"
+  },
+  {
+    "_id": "gen_seed_23_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10023",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:03:29.000Z"
+  },
+  {
+    "_id": "gen_seed_24_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10024",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C21",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:28:09.000Z"
+  },
+  {
+    "_id": "gen_seed_24_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10024",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:28:09.000Z"
+  },
+  {
+    "_id": "gen_seed_24_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10024",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:28:09.000Z"
+  },
+  {
+    "_id": "gen_seed_25_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10025",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:57:44.000Z"
+  },
+  {
+    "_id": "gen_seed_25_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10025",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M40",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T10:57:44.000Z"
+  },
+  {
+    "_id": "gen_seed_26_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10026",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M42",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T11:14:42.000Z"
+  },
+  {
+    "_id": "gen_seed_27_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10027",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K70",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T11:58:23.000Z"
+  },
+  {
+    "_id": "gen_seed_27_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10027",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T11:58:23.000Z"
+  },
+  {
+    "_id": "gen_seed_27_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10027",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C20",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T11:58:23.000Z"
+  },
+  {
+    "_id": "gen_seed_29_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10029",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T12:15:45.000Z"
+  },
+  {
+    "_id": "gen_seed_29_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10029",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M41",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T12:15:45.000Z"
+  },
+  {
+    "_id": "gen_seed_29_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10029",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C23",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T12:15:45.000Z"
+  },
+  {
+    "_id": "gen_seed_31_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10031",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C22",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T13:20:14.000Z"
+  },
+  {
+    "_id": "gen_seed_31_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10031",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T13:20:14.000Z"
+  },
+  {
+    "_id": "gen_seed_33_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10033",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T13:59:43.000Z"
+  },
+  {
+    "_id": "gen_seed_33_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10033",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C22",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T13:59:43.000Z"
+  },
+  {
+    "_id": "gen_seed_33_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10033",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M43",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T13:59:43.000Z"
+  },
+  {
+    "_id": "gen_seed_34_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10034",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K71",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T14:40:52.000Z"
+  },
+  {
+    "_id": "gen_seed_34_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10034",
+    "componente_tipo": "CONECTOR_USB",
+    "numero_serie_ou_lote_filho": "LOTE-USB-C22",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T14:40:52.000Z"
+  },
+  {
+    "_id": "gen_seed_34_3",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10034",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M41",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T14:40:52.000Z"
+  },
+  {
+    "_id": "gen_seed_36_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10036",
+    "componente_tipo": "MODULO_MEMORIA",
+    "numero_serie_ou_lote_filho": "LOTE-MEM-M41",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T15:17:30.000Z"
+  },
+  {
+    "_id": "gen_seed_40_1",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10040",
+    "componente_tipo": "CAPACITOR_BANK",
+    "numero_serie_ou_lote_filho": "LOTE-CAP-K70",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T17:21:31.000Z"
+  },
+  {
+    "_id": "gen_seed_40_2",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10040",
+    "componente_tipo": "CHIP_PROCESSADOR",
+    "numero_serie_ou_lote_filho": "LOTE-CHIP-X10",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-13T17:21:31.000Z"
+  },
+  {
+    "_id": "gen_5b8552e6",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10030",
+    "componente_tipo": "asd",
+    "numero_serie_ou_lote_filho": "12",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:55:01.905Z"
+  },
+  {
+    "_id": "gen_30cabf9f",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10030",
+    "componente_tipo": "dgf",
+    "numero_serie_ou_lote_filho": "5",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-10-15T22:55:01.905Z"
+  },
+  {
+    "_id": "gen_e038cc08",
+    "tenant_id": "tenant_alfa",
+    "numero_serie_pai": "SN-BR-10032",
+    "componente_tipo": "CHIP",
+    "numero_serie_ou_lote_filho": "123",
+    "estacao_id": "EST_02",
+    "registrado_em": "2026-11-12T23:17:42.910Z"
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "EST_01",
+    "nome": "Recebimento & Corte",
+    "ordem_sequencial": 1,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": "EST_02"
+  },
+  {
+    "_id": "EST_02",
+    "nome": "Soldagem SMT",
+    "ordem_sequencial": 2,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": "EST_03",
+    "registra_insumos": true
+  },
+  {
+    "_id": "EST_03",
+    "nome": "Controle de Qualidade",
+    "ordem_sequencial": 3,
+    "obrigatorio": true,
+    "proxima_estacao_padrao": null
+  }
+]
